@@ -1,6 +1,6 @@
 ---
 title: "Benchmarking an in-car assistant: from bug frequency to bug cost"
-description: "A ~1,000-driver survey, designed backward from the decisions, that changed how an engineering team prioritizes assistant bugs. Elastic Net, Shapley importance, penalty-reward asymmetry."
+description: "A ~1,000-driver survey, designed backward from the decisions, that changed how an engineering team prioritized assistant bugs. Elastic Net, Shapley importance, penalty-reward asymmetry."
 ---
 
 # Benchmarking an in-car assistant: from bug frequency to bug cost
