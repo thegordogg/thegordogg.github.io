@@ -7,7 +7,7 @@ description: "Three principles, the methods and tools I use, and what you will n
 
 ## Three principles
 
-**I design backward from the decision.** I start from the choice the team has to make and what it would take to make it well, then work back to the result format, the analysis, the sample, and only then the instrument. It keeps me from running "a study about users" instead of a study that answers a question, and it is how two separate asks became [one survey](/projects/assistant-benchmarking/) that changed how an engineering team prioritizes bugs.
+**I design backward from the decision.** I start from the choice the team has to make and what it would take to make it well, then work back to the result format, the analysis, the sample, and only then the instrument. It keeps me from running "a study about users" instead of a study that answers a question, and it is how two separate asks became [one survey](/projects/assistant-benchmarking/) that changed how an engineering team prioritized bugs.
 
 **I bring quantitative rigor to qualitative data, and the user's voice to quantitative data.** Open-ended answers get codebooks with rules, two coders, adjudication, and a quote behind every number ([example](/projects/coding-open-ends/)). Survey numbers get paired with verbatims so a product director can repeat the finding in their own words ([example](/projects/satisfaction-benchmark/)). Logs get joined to surveys, because behavior tells you what and how often, and attitudes tell you why and how widely ([example](/projects/attitudes-vs-behavior/)).
 
@@ -22,7 +22,7 @@ description: "Three principles, the methods and tools I use, and what you will n
 | Qualitative | Unmoderated and moderated think-alouds, semi-structured interviews, diary studies, affinity mapping, inductive codebooks with inter-rater reliability |
 | Behavioral data | API collection, NLP classification validated against human coding, experiment telemetry (Detection Response Task), logs joined to surveys |
 | AI-assisted pipelines | LLM-assisted coding with dual independent coding, blind adjudication, and human reliability checks; taxonomies and rubrics with traceable quotes |
-| Tools | R first (tidyverse, survey/srvyr, lme4, glmnet, lavaan, Shiny), Python, SQL, Qualtrics, UserTesting, Suzy |
+| Tools | R first (tidyverse, survey/srvyr, lme4, glmnet, lavaan, Shiny), Python, SQL (learning), Qualtrics, UserTesting, Suzy |
 
 ## What you won't find here
 
