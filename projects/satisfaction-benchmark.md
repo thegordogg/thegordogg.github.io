@@ -27,7 +27,7 @@ I built post-stratification weights to real fleet shares at both levels and appl
 
 Weighting didn't change the headline. The top drivers of satisfaction were system performance, latency and reliability, not missing features, either way. It did reorder the brands and the order of the drivers, which is exactly what partners act on, and unweighted results would have flattered whoever we over-sampled.
 
-Product strategy shifted from building new features toward fixing performance and reliability. The partner readouts focused on weaknesses tied to things partners can actually change, like hardware and software updates, and on premium versus mass-market comparisons so partners could adjust strategy by vehicle class. One brand led its peers on technical performance but trailed on usability, so its recommendations were interface changes rather than performance work.
+Partner strategy shifted from building new features toward fixing performance and reliability. The partner readouts focused on weaknesses tied to things partners can actually change, like hardware and software updates, and on premium versus mass-market comparisons so partners could adjust strategy by vehicle class. One brand led its peers on technical performance but trailed on usability, so its recommendations were interface changes rather than performance work.
 
 ## What I'd do differently
 
