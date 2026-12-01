@@ -11,7 +11,7 @@ Six projects, written the same way each time: what the team needed to decide, wh
 
 ### [Benchmarking an in-car assistant: from bug frequency to bug cost](/projects/assistant-benchmarking/)
 <span class="tag">Google · Android Auto</span><span class="tag">survey design</span><span class="tag">key-driver analysis</span><span class="tag">penalty-reward</span>
-Two asks became one instrument and about 1,000 drivers across three panels. Engineering adopted the resulting impact × frequency table and now prioritizes bugs by what they cost satisfaction rather than how often they're reported.
+Two asks became one instrument and about 1,000 drivers across three panels. Engineering adopted the resulting impact × frequency table and began prioritizing bugs by what they cost satisfaction rather than how often they're reported.
 
 ### [Coding 6,504 open-ended responses with an audit trail](/projects/coding-open-ends/)
 <span class="tag">Google · Android Auto</span><span class="tag">think-alouds</span><span class="tag">qualitative coding</span><span class="tag">LLM-assisted</span>
@@ -39,6 +39,6 @@ Interviews found the variable the theory was missing (expectations). Three exper
 
 ## Two more, briefly
 
-**Segmenting users to find interface friction (freelance, 2025).** For The Joint Chiropractic I designed custom survey instruments, modeled the responses in R, and used latent profile analysis to find data-driven user segments and isolate where the platform interface created friction. I worked with design and engineering on targeted accessibility and interface changes, and bug and support reports fell 64% after they shipped.
+**Segmenting users to find interface friction (freelance, 2025).** For The Joint Chiropractic I designed custom survey instruments, modeled the responses in R, and used latent profile analysis to find data-driven user segments and isolate where the platform interface created friction. I recommended targeted accessibility and interface changes, and bug and support reports fell 64% after they shipped.
 
 **Smaller studies at Google that changed decisions.** A matched comparison of two digital-car-key types from in-product surveys, restricted to car-phone pairs that supported both, which changed the recommendation to partners. A within-subject driving-simulator experiment (N = 14, Detection Response Task telemetry, mixed-effects models) on assistant displays and cognitive load, where I was the analysis lead. And 16 cognitive interviews on the team's core survey metrics that cut redundant items from an expensive survey and seeded an SEM/IRT validation plan.
